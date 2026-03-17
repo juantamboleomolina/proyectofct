@@ -1,8 +1,10 @@
 <?php
 
-use App\Http\Controllers\ChatbotController;
 
-Route::post('/chat', [ChatbotController::class, 'handleMessage'])->name('chat.message');
+
+Route::get('/', function () {
+    return view('welcome');
+});
 
 Route::get('/simulador-chat', function () {
     return view('chat');
